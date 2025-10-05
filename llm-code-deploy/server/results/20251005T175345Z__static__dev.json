@@ -1,0 +1,21 @@
+{
+  "kind": "static",
+  "received_at": "20251005T175345Z",
+  "sha": "dev",
+  "pages_url": "http://example.com/",
+  "checks": [
+    {
+      "name": "license_present",
+      "pass": true
+    },
+    {
+      "name": "secret_scan",
+      "pass": true
+    },
+    {
+      "name": "readme_present",
+      "pass": true
+    }
+  ],
+  "score": 3
+}
